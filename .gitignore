@@ -1,1 +1,36 @@
-build/*
+
+# Build artifacts
+build/
+.temp/
+
+# Bytecode files
+**/*.mv
+**/*.bcs
+
+# Move lock file
+Move.lock
+
+# IDE clutter
+.vscode/
+.idea/
+
+# macOS weirdness
+.DS_Store
+
+# Logs
+*.log
+
+# OneChain client configs
+client.yaml
+
+# Keys and secrets (DO NOT EVER COMMIT THESE)
+*.key
+*.pem
+*.seed
+*.mrenclave
+secret*
+private*
+keystore.json
+
+# Node / misc (in case you use tools)
+node_modules/
